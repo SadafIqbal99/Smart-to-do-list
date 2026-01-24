@@ -1,7 +1,6 @@
 ✨ Smart To-Do List Application
 
 A cute, minimal, and aesthetic to-do list web application designed to help users plan their day beautifully 💕
-
 This project was created using HTML, CSS, and JavaScript during my online internship at Arch Technologies, with a strong focus on UI/UX and interactivity.
 
 🎯 Features
