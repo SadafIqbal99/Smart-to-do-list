@@ -3,7 +3,7 @@ A cute, minimal, and aesthetic to-do list web application designed to help users
 This project was created using HTML, CSS, and JavaScript during my online internship at Arch Technologies, with a strong focus on UI/UX and interactivity.
 
 🎯 Features
-🎨 Cute & Modern Design
+ Cute & Modern Design
 Soft pink gradient background
 Clean card-based layout
 Heart and sparkle-inspired UI elements
