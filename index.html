@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Girly Smart To-Do 💖</title>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>💖 My Cute To-Do List 💖</h1>
+  <p class="subtitle">Plan your day beautifully ✨</p>
+
+  <!-- CATEGORY TABS -->
+  <div class="tabs">
+    <button class="tab active" onclick="filterTasks('All', this)">✨ All</button>
+    <button class="tab" onclick="filterTasks('Study', this)">📚 Study</button>
+    <button class="tab" onclick="filterTasks('Self-Care', this)">🌸 Self-Care</button>
+    <button class="tab" onclick="filterTasks('Work', this)">💻 Work</button>
+  </div>
+
+  <!-- INPUT AREA -->
+  <div class="input-box">
+    <input type="text" id="taskInput" placeholder="✨ What’s your task, girl?">
+
+    <select id="category">
+      <option value="Study">📚 Study</option>
+      <option value="Self-Care">🌸 Self-Care</option>
+      <option value="Work">💻 Work</option>
+    </select>
+
+    <div class="row">
+      <select id="priority">
+        <option value="Low">🌷 Low</option>
+        <option value="Medium">🎀 Medium</option>
+        <option value="High">🔥 High</option>
+      </select>
+
+      <input type="date" id="date">
+    </div>
+
+    <button onclick="addTask()">💗 Add Task</button>
+  </div>
+
+  <!-- TASK LIST -->
+  <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

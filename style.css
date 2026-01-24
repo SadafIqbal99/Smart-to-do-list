@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffd6e8, #e0c3fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(255,105,180,0.25);
+}
+
+h1 {
+  text-align: center;
+  color: #ff5fa2;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.tab {
+  flex: 1;
+  margin: 0 3px;
+  padding: 8px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  background: #ffe1ef;
+  color: #ff4f9a;
+  font-weight: bold;
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #ff85c1, #ff5fa2);
+  color: white;
+}
+
+/* INPUT AREA */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-box input,
+.input-box select {
+  padding: 12px;
+  border-radius: 15px;
+  border: 1px solid #f3c1d9;
+  outline: none;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background: linear-gradient(135deg, #ff85c1, #ff5fa2);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 8px 15px rgba(255,95,162,0.3);
+}
+
+button:hover {
+  transform: scale(1.04);
+}
+
+/* TASK LIST */
+ul {
+  list-style: none;
+  margin-top: 25px;
+}
+
+li {
+  background: #fff0f7;
+  padding: 15px;
+  border-radius: 18px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 15px rgba(255,182,193,0.25);
+}
+
+li.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* ✔️ CHECKBOX */
+.checkbox {
+  accent-color: #ff5fa2;
+  width: 18px;
+  height: 18px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.task-info strong {
+  color: #ff4f9a;
+}
+
+.task-info small {
+  font-size: 12px;
+  color: #777;
+}
+
+.actions i {
+  margin-left: 10px;
+  cursor: pointer;
+  color: #ff69b4;
+}
+
+.actions i:hover {
+  color: #ff1493;
+}
