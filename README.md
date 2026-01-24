@@ -1,9 +1,9 @@
-✨ Smart To-Do List Application
+✨** Smart To-Do List Application**
 
 A cute, minimal, and aesthetic to-do list web application designed to help users plan their day beautifully 💕
 This project was created using HTML, CSS, and JavaScript during my online internship at Arch Technologies, with a strong focus on UI/UX and interactivity.
 
-🎯 Features
+🎯 **Features**
 
  Cute & Modern Design
  
@@ -17,7 +17,7 @@ Smooth hover effects and transitions
 
 Fully responsive design for mobile, tablet, and desktop
 
-📝 Task Management
+📝 **Task Management**
 
 Add tasks easily using a simple input field
 
@@ -36,7 +36,7 @@ Choose due dates using a date picker
 Mark tasks as completed with checkboxes
 
 
-🛠️ Technologies Used
+🛠️** Technologies Used**
 
 HTML – Structure and layout
 
@@ -44,7 +44,7 @@ CSS – Styling, animations, and responsiveness
 
 JavaScript – Task logic and interactivity
 
-🎓 Internship Project
+🎓 **Internship Project**
 
 This project was developed as part of my online internship at Arch Technologies, where I practiced:
 
@@ -56,7 +56,7 @@ Writing clean and readable JavaScript
 
 Building interactive real-world web applications
 
-📁 Project Structure
+📁** Project Structure**
 
 Smart-todo-list/
 │
